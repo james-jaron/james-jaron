@@ -1,6 +1,6 @@
 Hi! I am James: BS Computer Science Student @ University of the Philippines - Los Baňos, DOST-SEI Scholar
-Pronouns: He/Him
-Current Focus: CS50, graphic design
+- Pronouns: He/Him
+- Current Focus: CS50, graphic design
 
 <!--
 **james-jaron/james-jaron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
