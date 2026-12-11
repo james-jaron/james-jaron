@@ -1,5 +1,8 @@
-## Hi! I am James: BS Computer Science Student @ University of the Philippines - Los Baňos, DOST-SEI Scholar. 
-Pronouns: He/Him. 
+Larp
+---
+Hi! I am James: BS Computer Science Student @ University of the Philippines - Los Baňos, DOST-SEI Scholar.
+- - -
+Pronouns: He/Him\
 Current Focus: CS50, graphic design. 
 
 <!--
